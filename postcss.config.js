@@ -1,11 +1,10 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
-/* eslint-disable no-unused-vars */
 
 const isProd = process.env.NODE_ENV === 'production'
 
 export default (ctx) => {
     // ! единая точка чтения опций из gulp
-    const ctxOptions = ctx.options?.config?.ctx || {}
+    const ctxOptions = ctx.config?.ctx || {}
 
     const cssMode = ctxOptions.cssMode || 'scss'
     const isMobileFirst = ctxOptions.isMobileFirst || false
