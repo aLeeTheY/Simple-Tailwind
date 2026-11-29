@@ -63,7 +63,7 @@
     }
 
     .nav-menu__hidden-menu {
-        @apply fixed inset-0 bg-[#EBEBEB] will-change-transform transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] -translate-x-full z-10 flex flex-col;
+        @apply fixed inset-0 bg-[#EBEBEB] will-change-[translate] transition-[translate] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] -translate-x-full z-10 flex flex-col;
 
         &:target {
             @apply -translate-x-0;
@@ -240,7 +240,7 @@
         @apply relative isolate max-w-min flex flex-nowrap items-center gap-x-5 text-[#7875FE] outline-none transition-colors duration-300;
 
         &::before {
-            @apply content-[''] absolute -inset-4 -z-10 bg-transparent origin-left will-change-transform transition-all duration-300;
+            @apply content-[''] absolute -inset-4 -z-10 bg-transparent origin-left transition-all duration-300;
         }
 
         & span {
@@ -255,7 +255,7 @@
             }
 
             svg {
-                @apply absolute z-10 right-0 top-1/2 -translate-y-1/2 overflow-visible will-change-transform transition-transform duration-300;
+                @apply absolute z-10 right-0 top-1/2 -translate-y-1/2 overflow-visible will-change-[translate] transition-[translate] duration-300;
             }
         }
 
