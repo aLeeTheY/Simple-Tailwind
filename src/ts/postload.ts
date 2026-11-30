@@ -5,9 +5,11 @@
 // * -------------------
 
 // * --- my scripts
-// ...
+import { initMobileMenuManager } from 'modules/postload/mobile-menu__manager'
 // * --------------
 
 // ! --- БАЗОВЫЙ UI СТРАНИЦЫ | СТАРТУЕТ МГНОВЕННО ПОСЛЕ ЗАГРУЗКИ
 // ! -----------------------------------------------------------
-document.addEventListener('DOMContentLoaded', () => {})
+document.addEventListener('DOMContentLoaded', () => {
+    initMobileMenuManager()
+})
