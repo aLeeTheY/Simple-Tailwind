@@ -1,14 +1,13 @@
 <header id="header" class="flex flex-col border-b-0 border-b-[#ddd] desktop:border-b" data-beasties-container>
     <!-- * desktop var --->
     <div class="wrapper flex justify-center items-center py-11 tablet:justify-between desktop:py-29">
-        <a class="logo" href="#back-to-top">
+        <a class="logo" href="#back-to-top" aria-label="Логотип компании">
             <svg width="140" height="22" aria-hidden="true">
                 <use href="@icons/logo/logo.svg"></use>
-                <span class="sr-only">Логотип компании</span>
             </svg>
         </a>
 
-        <nav class="flex gap-x-60 items-center">
+        <nav aria-label="Навигация в шапке сайта" class="flex gap-x-60 items-center">
             <ul class="hidden desktop:flex desktop:gap-x-60 desktop:items-center">
                 <li><a class="nav-menu__link" href="#!">Продукция</a></li>
                 <li><a class="nav-menu__link" href="#!">Материалы</a></li>
@@ -30,21 +29,14 @@
                     target="_blank"
                     autocomplete="on">
                     <label for="search-toggle" class="search-form__search-btn cursor-pointer">
+                        <span class="sr-only">Открыть поиск</span>
                         <svg width="24" height="24" aria-hidden="true">
                             <use href="@icons/form/search-form__search-btn.svg"></use>
-                            <span class="sr-only">Поиск</span>
                         </svg>
                     </label>
 
-                    <!-- * old search btn --->
-                    <!-- <button id="sf-search-btn" class="search-form__search-btn" type="submit">
-                        <svg width="24" height="24" aria-hidden="true">
-                            <use href="@icons/form/search-form__search-btn.svg"></use>
-                            <span class="sr-only">Поиск</span>
-                        </svg>
-                    </button> -->
-
                     <div class="search-form__search-field-wrapper">
+                        <label for="sf-input-field" class="sr-only">Поиск по сайту</label>
                         <input
                             name="search_data"
                             id="sf-input-field"
@@ -56,22 +48,20 @@
                             placeholder="Найти"
                             required />
 
-                        <button id="sf-close-btn" class="search-form__close-btn" type="reset">
+                        <button id="sf-close-btn" class="search-form__close-btn" type="reset" aria-label="Очистить строку поиска">
                             <svg width="6" height="6" aria-hidden="true">
                                 <use href="@icons/form/search-form__close-btn.svg"></use>
-                                <span class="sr-only">Очистить строку поиска</span>
                             </svg>
                         </button>
                     </div>
 
-                    <button id="sf-search-btn" type="submit" class="sr-only">Поиск</button>
+                    <button id="sf-search-btn" type="submit" class="sr-only">Поиск по сайту</button>
                 </form>
 
                 <!-- * login btn --->
-                <a class="nav-menu__link--with-icon hidden tablet:block" href="#!">
+                <a class="nav-menu__link--with-icon hidden tablet:block" href="#!" aria-label="Авторизация">
                     <svg width="24" height="24" aria-hidden="true">
                         <use href="@icons/menu/login.svg"></use>
-                        <span class="sr-only">Авторизация</span>
                     </svg>
                 </a>
             </div>
@@ -79,11 +69,10 @@
     </div>
 
     <div class="wrapper flex justify-between items-center py-17 laptop:py-19 border-y border-y-[#ddd] desktop:hidden">
-        <nav class="w-full isolate flex justify-between items-center tablet:hidden">
-            <a class="nav-menu__link--with-icon" href="#open-menu">
+        <nav aria-label="Мобильная навигация: строка 1" class="w-full isolate flex justify-between items-center tablet:hidden">
+            <a class="nav-menu__link--with-icon" href="#open-menu" aria-label="Открыть меню">
                 <svg width="30" height="30" aria-hidden="true">
                     <use href="@icons/menu/hamburger_menu.svg"></use>
-                    <span class="sr-only">Открыть меню</span>
                 </svg>
             </a>
 
@@ -101,21 +90,14 @@
                     target="_blank"
                     autocomplete="on">
                     <label for="search-toggle-mobile" class="search-form__search-btn cursor-pointer">
+                        <span class="sr-only">Открыть поиск</span>
                         <svg width="24" height="24" aria-hidden="true">
                             <use href="@icons/form/search-form__search-btn.svg"></use>
-                            <span class="sr-only">Поиск</span>
                         </svg>
                     </label>
 
-                    <!-- * old search btn --->
-                    <!-- <button id="sf-search-btn-mobile" class="search-form__search-btn" type="submit">
-                        <svg width="24" height="24" aria-hidden="true">
-                            <use href="@icons/form/search-form__search-btn.svg"></use>
-                            <span class="sr-only">Поиск</span>
-                        </svg>
-                    </button> -->
-
                     <div class="search-form__search-field-wrapper">
+                        <label for="sf-input-field-mobile" class="sr-only">Поиск по сайту</label>
                         <input
                             name="search_data"
                             id="sf-input-field-mobile"
@@ -127,41 +109,37 @@
                             placeholder="Найти"
                             required />
 
-                        <button id="sf-close-btn-mobile" class="search-form__close-btn" type="reset">
+                        <button id="sf-close-btn-mobile" class="search-form__close-btn" type="reset" aria-label="Очистить строку поиска">
                             <svg width="6" height="6" aria-hidden="true">
                                 <use href="@icons/form/search-form__close-btn.svg"></use>
-                                <span class="sr-only">Очистить строку поиска</span>
                             </svg>
                         </button>
                     </div>
 
-                    <button id="sf-search-btn-mobile" type="submit" class="sr-only">Поиск</button>
+                    <button id="sf-search-btn-mobile" type="submit" class="sr-only">Поиск по сайту</button>
                 </form>
 
                 <!-- * login btn --->
-                <a class="nav-menu__link--with-icon" href="#!">
+                <a class="nav-menu__link--with-icon" href="#!" aria-label="Авторизация">
                     <svg width="24" height="24" aria-hidden="true">
                         <use href="@icons/menu/login.svg"></use>
-                        <span class="sr-only">Авторизация</span>
                     </svg>
                 </a>
             </div>
 
             <div id="open-menu" class="nav-menu__hidden-menu">
                 <div class="flex justify-center items-center py-11 bg-white">
-                    <a class="logo" href="#back-to-top">
+                    <a class="logo" href="#back-to-top" aria-label="Наверх">
                         <svg width="140" height="22" aria-hidden="true">
                             <use href="@icons/logo/logo.svg"></use>
-                            <span class="sr-only">Наверх</span>
                         </svg>
                     </a>
                 </div>
 
                 <div class="flex flex-col items-start p-15 gap-y-22">
-                    <a class="nav-menu__link--with-icon" href="#!">
+                    <a class="nav-menu__link--with-icon" href="#" aria-label="Закрыть меню">
                         <svg width="30" height="30" aria-hidden="true">
                             <use href="@icons/menu/close.svg"></use>
-                            <span class="sr-only">Закрыть меню</span>
                         </svg>
                     </a>
 
@@ -177,7 +155,7 @@
             <div class="menu-fade"></div>
         </nav>
 
-        <nav class="w-full hidden tablet:block">
+        <nav aria-label="Мобильная навигация: строка 2" class="w-full hidden tablet:block">
             <ul class="flex gap-x-50 items-center justify-between">
                 <li><a class="nav-menu__link" href="#!">Продукция</a></li>
                 <li><a class="nav-menu__link" href="#!">Материалы</a></li>
