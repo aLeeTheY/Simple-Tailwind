@@ -333,8 +333,8 @@ Simple-Tailwind/
 │   │   │   │   └── arrow.svg
 │   │   │   │
 │   │   │   └── social/
-│   │   │       ├── facebook.svg
-│   │   │       ├── instagram.svg
+│   │   │       ├── behance.svg
+│   │   │       ├── bluesky.svg
 │   │   │       ├── twitter.svg
 │   │   │       └── youtube.svg
 │   │   │
