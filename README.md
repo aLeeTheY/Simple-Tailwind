@@ -23,7 +23,7 @@
   <h1 align="center">Simple Tailwind</h1>
 
   <p align="center">
-    📄 Landing page for a custom paper products studio — packaging, bags, cases, and a branded sketchbook.
+    📄 Landing page for a paper products studio built with Tailwind CSS.
     <br />
     <br />
     <img src="docs/assets/00__repo_cover.png" alt="Repository Cover" width="100%" />
@@ -81,7 +81,7 @@
 
 ## ℹ️ About the Project <span id="about-the-project"></span>
 
-The goal of this project is to develop a single-page responsive landing page for a studio, with a focus on mastering [Tailwind CSS](https://tailwindcss.com/) and [Beasties](https://github.com/danielroe/beasties).
+The goal of this project is to develop a single-page responsive landing page for a paper products studio, with a focus on mastering [Tailwind CSS](https://tailwindcss.com/) and [Beasties](https://github.com/danielroe/beasties).
 
 > [!NOTE]
 > The frontend is built on a custom Gulp setup. Its documentation is available in the repository:
@@ -95,8 +95,7 @@ The goal of this project is to develop a single-page responsive landing page for
 
 ### 🎨 Design <a id="design"></a>
 
-The visual part is based on the [**Simple**](https://verstaem.online/layouts/simple) layout provided by the [**verstaem.online**](https://verstaem.online/) platform.<br />
-The objective is to recreate the interface using **Tailwind CSS** and adapt it to various screen sizes.
+The visual part is based on the [**Simple**](https://verstaem.online/layouts/simple) layout provided by the [**verstaem.online**](https://verstaem.online/) platform.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -105,7 +104,7 @@ The objective is to recreate the interface using **Tailwind CSS** and adapt it t
 
 ### 🎬 Showcase <span id="showcase"></span>
 
-A video demonstration of the project is presented below (_click any image to open the live demo_):
+A video demonstration of the project is presented below _(click any image to open the live demo)_:
 
 <div align="center">
 
@@ -128,13 +127,13 @@ A video demonstration of the project is presented below (_click any image to ope
 
 ### ✨ Key Features <span id="key-features"></span>
 
-- 🧩 **Tailwind CSS:** a modern approach to website styling using utility-first classes.
-- ⚡ **High Loading Speed:** critical CSS is inlined into the <code encoded-by-transform-md="true">&lt;head&gt;</code>, raster images are converted to AVIF/WebP, icons are compiled into an SVG sprite, and HTML/CSS are minified during the build process.
-- 💧 **Fluid Design:** fluid layout with smooth typography based on 4 breakpoints (implemented via <code encoded-by-transform-md="true">clamp()</code>): mobile → tablet → laptop → desktop.
+- 🧩 **Tailwind CSS:** a modern approach to website styling using utility classes.
+- ⚡ **High Loading Speed:** critical CSS is inlined directly into <code encoded-by-transform-md="true">&lt;head&gt;</code>, raster images are converted to AVIF/WebP, icons are compiled into an SVG sprite, and HTML/CSS are minified during the build process.
+- 💧 **Fluid Design:** fluid layout with smooth typography and spacing based on 4 breakpoints (implemented via <code encoded-by-transform-md="true">clamp()</code>): mobile → tablet → laptop → desktop.
 
 #### ⚡ Google Lighthouse Benchmark <a id="google-lighthouse-benchmark"></a>
 
-To confirm the quality of the layout, the test results from the **Google Lighthouse** benchmark (desktop and mobile versions) are presented below:
+Below are the **Google Lighthouse** benchmark results for the desktop and mobile versions:
 
 <div align="center">
 
@@ -158,6 +157,7 @@ _For convenience, all information is divided into categories._
 
 - [![Nunjucks][Nunjucks-logo]][Nunjucks-url] <sup>— component-based templating engine for modular HTML page assembly</sup>
 - [![Tailwind CSS][TailwindCSS-logo]][TailwindCSS-url] <sup>— utility-first CSS framework for interface styling</sup>
+- [![TypeScript][TypeScript-logo]][TypeScript-url] <sup>— strictly typed language for client-side logic development</sup>
 
 </details>
 
@@ -165,7 +165,7 @@ _For convenience, all information is divided into categories._
 <summary>📦 Build</summary>
 
 - [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— runtime environment for JavaScript packages</sup>
-  - [![Npm][Npm-logo]][Npm-url] <sup>— JavaScript package manager and dependency management</sup>
+  - [![npm][npm-logo]][npm-url] <sup>— JavaScript package manager and dependency management</sup>
 - [![Gulp 5][Gulp-logo]][Gulp-url] <sup>— task runner and build pipeline orchestrator</sup>
   - **Packages integrated into Gulp:**
     - [![SVGO][SVGO-logo]][SVGO-url] <sup>— vector image processing and SVG sprite generation</sup>
@@ -181,7 +181,7 @@ _For convenience, all information is divided into categories._
 <details>
 <summary>🧪 Testing</summary>
 
-- [![PlayWright][PlayWright-logo]][PlayWright-url] <sup>— manual layout testing across browser engines: Chromium (Google Chrome), Gecko (Mozilla Firefox), and WebKit (Safari)</sup>
+- [![Playwright][Playwright-logo]][Playwright-url] <sup>— manual layout testing across browser engines: Chromium (Google Chrome), Gecko (Mozilla Firefox), and WebKit (Safari)</sup>
 
 </details>
 
@@ -414,16 +414,16 @@ Simple-Tailwind/
 │   │   ├── robots.txt
 │   │   └── sitemap.xml
 │   │
-│   ├── ts/                                         # TypeScript source files (not used in the project)
+│   ├── ts/                                         # TypeScript source files
 │   │   ├── modules/
 │   │   │   └── postload/
-│   │   │       └── .gitkeep
+│   │   │       └── mobile-menu__manager.ts
 │   │   │
 │   │   └── postload.ts
 │   │
 │   └── site.config.json                            # Base domains and URL path prefixes for different build scenarios
 │
-├── tests/                                          # Manual layout testing via PlayWright
+├── tests/                                          # Manual layout testing via Playwright
 │   └── playwright/
 │       ├── example.spec.ts
 │       └── start_manual_website_test_in_playwright_browsers.ts
@@ -613,7 +613,7 @@ GitHub: [aLeeTheY](https://github.com/aLeeTheY) <br/> Telegram: [@aLeeTheY](http
 - [Nunjucks](https://mozilla.github.io/nunjucks/)
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Node.js](https://nodejs.org/)
-- [Npm](https://www.npmjs.com/)
+- [npm](https://www.npmjs.com/)
 - [Gulp](https://gulpjs.com/)
 - [Sharp](https://sharp.pixelplumbing.com/)
 - [SVGO](https://github.com/svg/svgo)
@@ -668,16 +668,15 @@ Without these tools, the development of this project would have been **impossibl
 [Nunjucks-url]: https://mozilla.github.io/nunjucks/
 [TailwindCSS-logo]: https://img.shields.io/badge/tailwindcss-38B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white
 [TailwindCSS-url]: https://tailwindcss.com/
-
-<!-- [TypeScript-logo]: https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=for-the-badge
-[TypeScript-url]: https://www.typescriptlang.org/ -->
+[TypeScript-logo]: https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=for-the-badge
+[TypeScript-url]: https://www.typescriptlang.org/
 
 <!-- * technologies | build --->
 
 [NodeJS-logo]: https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white&style=for-the-badge
 [NodeJS-url]: https://nodejs.org/
-[Npm-logo]: https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff&style=for-the-badge
-[Npm-url]: https://www.npmjs.com/
+[npm-logo]: https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff&style=for-the-badge
+[npm-url]: https://www.npmjs.com/
 [Gulp-logo]: https://img.shields.io/badge/GULP-%23CF4647.svg?style=for-the-badge&logo=gulp&logoColor=white
 [Gulp-url]: https://gulpjs.com/
 [PostCSS-logo]: https://img.shields.io/badge/PostCSS-%23DD3A0A.svg?style=for-the-badge&logo=postcss&logoColor=white

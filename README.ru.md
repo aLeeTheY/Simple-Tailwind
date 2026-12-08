@@ -23,7 +23,7 @@
   <h1 align="center">Simple Tailwind</h1>
 
   <p align="center">
-    📄 Лендинг для студии бумажных изделий на заказ — упаковка, пакеты, кейсы и фирменный скетчбук.
+    📄 Лендинг для студии бумажных изделий, созданный с использованием Tailwind CSS.
     <br />
     <br />
     <img src="docs/assets/00__repo_cover.png" alt="Обложка репозитория" width="100%" />
@@ -81,7 +81,7 @@
 
 ## ℹ️ О проекте <span id="about-the-project"></span>
 
-Цель проекта — разработка одностраничного адаптивного лендинга для студии с акцентом на освоение [Tailwind CSS](https://tailwindcss.com/) и [Beasties](https://github.com/danielroe/beasties).
+Цель проекта — разработка одностраничного адаптивного лендинга для студии бумажных изделий с акцентом на освоение [Tailwind CSS](https://tailwindcss.com/) и [Beasties](https://github.com/danielroe/beasties).
 
 > [!NOTE]
 > Фронтенд построен на базе авторской Gulp-сборки. Её документация доступна в репозитории:
@@ -95,8 +95,7 @@
 
 ### 🎨 Дизайн <a id="design"></a>
 
-Визуальная часть базируется на макете [**Simple**](https://verstaem.online/layouts/simple) от платформы [**верстаем.онлайн**](https://verstaem.online/).<br />
-Задача — воссоздать интерфейс с применением **Tailwind CSS** и адаптировать его под разные экраны.
+Визуальная часть базируется на макете [**Simple**](https://verstaem.online/layouts/simple) от платформы [**верстаем.онлайн**](https://verstaem.online/).
 
 <p align="right">(<a href="#readme-top">наверх</a>)</p>
 
@@ -105,7 +104,7 @@
 
 ### 🎬 Демонстрация работы <span id="showcase"></span>
 
-Видеодемонстрация проекта представлена ниже (_нажмите на любое изображение для перехода к live-демо_):
+Видеодемонстрация проекта представлена ниже _(нажмите на любое изображение для перехода к live-демо)_:
 
 <div align="center">
 
@@ -129,12 +128,12 @@
 ### ✨ Ключевые особенности <span id="key-features"></span>
 
 - 🧩 **Tailwind CSS:** современный подход к стилизации сайтов, с помощью утилитарных классов.
-- ⚡ **Высокая скорость загрузки:** критический CSS инлайнится в <code encoded-by-transform-md="true">&lt;head&gt;</code>, растровые изображения конвертируются в AVIF/WebP, иконки собираются в SVG-спрайт, HTML/CSS минифицируются на этапе сборки.
-- 💧 **Fluid Design:** резиновая вёрстка с плавной типографикой на основе 4-х breakpoint'ов (реализация через <code encoded-by-transform-md="true">clamp()</code>): mobile → tablet → laptop → desktop.
+- ⚡ **Высокая скорость загрузки:** критический CSS встраивается напрямую в <code encoded-by-transform-md="true">&lt;head&gt;</code>, растровые изображения конвертируются в AVIF/WebP, иконки собираются в SVG-спрайт, HTML/CSS сжимаются на этапе сборки.
+- 💧 **Fluid Design:** резиновая вёрстка с плавной типографикой на основе 4-х контрольных точек (реализация через функцию <code encoded-by-transform-md="true">clamp()</code>): смартфон → планшет → ноутбук → компьютер.
 
 #### ⚡ Google Lighthouse Benchmark <a id="google-lighthouse-benchmark"></a>
 
-В качестве подтверждения качества вёрстки ниже представлены результаты тестирования в бенчмарке **Google Lighthouse** (десктопная и мобильная версии):
+Ниже представлены результаты тестирования в бенчмарке **Google Lighthouse** для десктопной и мобильной версий:
 
 <div align="center">
 
@@ -166,8 +165,7 @@ _Для удобства вся информация разбита по кат�
 
 - [![Nunjucks][Nunjucks-logo]][Nunjucks-url] <sup>— компонентный шаблонизатор для модульной сборки HTML-страниц</sup>
 - [![Tailwind CSS][TailwindCSS-logo]][TailwindCSS-url] <sup>— утилитарный CSS-фреймворк для стилизации интерфейса</sup>
-
-<!-- - [![TypeScript][TypeScript-logo]][TypeScript-url] <sup>— строготипизированный язык для разработки клиентской логики</sup> -->
+- [![TypeScript][TypeScript-logo]][TypeScript-url] <sup>— строготипизированный язык для разработки клиентской логики</sup>
 
 </details>
 
@@ -192,7 +190,7 @@ _Для удобства вся информация разбита по кат�
 <summary>📦 Сборка</summary>
 
 - [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— runtime-окружение для JavaScript-пакетов</sup>
-  - [![Npm][Npm-logo]][Npm-url] <sup>— менеджер JavaScript-пакетов и управление зависимостями</sup>
+  - [![npm][npm-logo]][npm-url] <sup>— менеджер JavaScript-пакетов и управление зависимостями</sup>
 - [![Gulp 5][Gulp-logo]][Gulp-url] <sup>— таск-раннер и оркестратор пайплайнов сборки</sup>
   - **Пакеты, интегрированные в Gulp:**
     - [![SVGO][SVGO-logo]][SVGO-url] <sup>— обработка векторных изображений и создание SVG-спрайтов</sup>
@@ -208,7 +206,7 @@ _Для удобства вся информация разбита по кат�
 <details>
 <summary>🧪 Тестирование</summary>
 
-- [![PlayWright][PlayWright-logo]][PlayWright-url] <sup>— ручное тестирование верстки в браузерных движках: Chromium (Google Chrome), Gecko (Mozilla Firefox) и WebKit (Safari)</sup>
+- [![Playwright][Playwright-logo]][Playwright-url] <sup>— ручное тестирование верстки в браузерных движках: Chromium (Google Chrome), Gecko (Mozilla Firefox) и WebKit (Safari)</sup>
 
 </details>
 
@@ -441,16 +439,16 @@ Simple-Tailwind/
 │   │   ├── robots.txt
 │   │   └── sitemap.xml
 │   │
-│   ├── ts/                                         # Исходники скриптов TypeScript (не используются в проекте)
+│   ├── ts/                                         # Исходники скриптов TypeScript
 │   │   ├── modules/
 │   │   │   └── postload/
-│   │   │       └── .gitkeep
+│   │   │       └── mobile-menu__manager.ts
 │   │   │
 │   │   └── postload.ts
 │   │
 │   └── site.config.json                            # Базовые домены и префиксы путей URL для разных сценариев сборки
 │
-├── tests/                                          # Ручное тестирование вёрстки через PlayWright
+├── tests/                                          # Ручное тестирование вёрстки через Playwright
 │   └── playwright/
 │       ├── example.spec.ts
 │       └── start_manual_website_test_in_playwright_browsers.ts
@@ -640,7 +638,7 @@ GitHub: [aLeeTheY](https://github.com/aLeeTheY) <br/> Telegram: [@aLeeTheY](http
 - [Nunjucks](https://mozilla.github.io/nunjucks/)
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Node.js](https://nodejs.org/)
-- [Npm](https://www.npmjs.com/)
+- [npm](https://www.npmjs.com/)
 - [Gulp](https://gulpjs.com/)
 - [Sharp](https://sharp.pixelplumbing.com/)
 - [SVGO](https://github.com/svg/svgo)
@@ -695,16 +693,15 @@ GitHub: [aLeeTheY](https://github.com/aLeeTheY) <br/> Telegram: [@aLeeTheY](http
 [Nunjucks-url]: https://mozilla.github.io/nunjucks/
 [TailwindCSS-logo]: https://img.shields.io/badge/tailwindcss-38B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white
 [TailwindCSS-url]: https://tailwindcss.com/
-
-<!-- [TypeScript-logo]: https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=for-the-badge
-[TypeScript-url]: https://www.typescriptlang.org/ -->
+[TypeScript-logo]: https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=for-the-badge
+[TypeScript-url]: https://www.typescriptlang.org/
 
 <!-- * technologies | build --->
 
 [NodeJS-logo]: https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white&style=for-the-badge
 [NodeJS-url]: https://nodejs.org/
-[Npm-logo]: https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff&style=for-the-badge
-[Npm-url]: https://www.npmjs.com/
+[npm-logo]: https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff&style=for-the-badge
+[npm-url]: https://www.npmjs.com/
 [Gulp-logo]: https://img.shields.io/badge/GULP-%23CF4647.svg?style=for-the-badge&logo=gulp&logoColor=white
 [Gulp-url]: https://gulpjs.com/
 [PostCSS-logo]: https://img.shields.io/badge/PostCSS-%23DD3A0A.svg?style=for-the-badge&logo=postcss&logoColor=white
