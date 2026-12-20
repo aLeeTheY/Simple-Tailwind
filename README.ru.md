@@ -632,7 +632,7 @@ GitHub: [aLeeTheY](https://github.com/aLeeTheY) <br/> Telegram: [@aLeeTheY](http
 
 [aLeeTheY](https://github.com/aLeeTheY) выражает благодарность разработчикам и сообществам следующих проектов:
 
-- [верстаем.онлайн](https://verstaem.online/) (за дизайн-макет **Simple**)
+- [верстаем.онлайн](https://verstaem.online/) (за дизайн-макет [**Simple**](https://verstaem.online/layouts/simple))
 - [Figma](https://www.figma.com/)
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Nunjucks](https://mozilla.github.io/nunjucks/)

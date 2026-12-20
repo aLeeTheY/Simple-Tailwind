@@ -607,7 +607,7 @@ GitHub: [aLeeTheY](https://github.com/aLeeTheY) <br/> Telegram: [@aLeeTheY](http
 
 [aLeeTheY](https://github.com/aLeeTheY) thanks the developers and communities behind the following projects:
 
-- [verstaem.online](https://verstaem.online/) (for the **Simple** design layout)
+- [verstaem.online](https://verstaem.online/) (for the [**Simple**](https://verstaem.online/layouts/simple) design layout)
 - [Figma](https://www.figma.com/)
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Nunjucks](https://mozilla.github.io/nunjucks/)
