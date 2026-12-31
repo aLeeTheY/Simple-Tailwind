@@ -48,8 +48,8 @@
         <li>
           <a href="#showcase">🎬 Демонстрация работы</a>
           <ul>
-            <li><a href="#website-walkthrough">🖥️📱 Обзор лендинга</a></li>
-            <li><a href="#fluid-design-demo">💧 Демонстрация fluid-адаптива</a></li>
+            <li><a href="#website-walkthrough">🖥️📱 Обзор лендинга (Desktop + Mobile)</a></li>
+            <li><a href="#fluid-design-demo">💧 Демонстрация fluid-адаптива (DevTools Stretch Test)</a></li>
           </ul>
         </li>
         <li><a href="#key-features">✨ Ключевые особенности</a></li>
@@ -129,7 +129,7 @@
 
 - 🧩 **Tailwind CSS:** современный подход к стилизации сайтов, с помощью утилитарных классов.
 - ⚡ **Высокая скорость загрузки:** критический CSS встраивается напрямую в <code encoded-by-transform-md="true">&lt;head&gt;</code>, растровые изображения конвертируются в AVIF/WebP, иконки собираются в SVG-спрайт, HTML/CSS сжимаются на этапе сборки.
-- 💧 **Fluid Design:** резиновая вёрстка с плавной типографикой на основе 4-х контрольных точек (реализация через функцию <code encoded-by-transform-md="true">clamp()</code>): смартфон → планшет → ноутбук → компьютер.
+- 💧 **Fluid Design:** резиновая вёрстка с плавным изменением размеров шрифтов и отступов на основе 4-х контрольных точек (реализация через функцию <code encoded-by-transform-md="true">clamp()</code>): смартфон → планшет → ноутбук → компьютер.
 
 #### ⚡ Google Lighthouse Benchmark <a id="google-lighthouse-benchmark"></a>
 
@@ -137,9 +137,9 @@
 
 <div align="center">
 
-|                          🖥️ Desktop Version                          |                         📱 Mobile Version                          |
-| :------------------------------------------------------------------: | :----------------------------------------------------------------: |
-| ![Lighthouse Desktop](docs/assets/benchmark/lighthouse__desktop.png) | ![Lighthouse Mobile](docs/assets/benchmark/lighthouse__mobile.png) |
+|                                 🖥️ Desktop Version                                  |                                 📱 Mobile Version                                 |
+| :---------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: |
+| ![Lighthouse Desktop: 97/92/100/100](docs/assets/benchmark/lighthouse__desktop.png) | ![Lighthouse Mobile: 98/92/100/100](docs/assets/benchmark/lighthouse__mobile.png) |
 
 </div>
 
@@ -189,7 +189,7 @@ _Для удобства вся информация разбита по кат�
 <details>
 <summary>📦 Сборка</summary>
 
-- [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— runtime-окружение для JavaScript-пакетов</sup>
+- [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— программная среда для выполнения JavaScript-кода</sup>
   - [![npm][npm-logo]][npm-url] <sup>— менеджер JavaScript-пакетов и управление зависимостями</sup>
 - [![Gulp 5][Gulp-logo]][Gulp-url] <sup>— таск-раннер и оркестратор пайплайнов сборки</sup>
   - **Пакеты, интегрированные в Gulp:**

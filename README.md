@@ -48,8 +48,8 @@
         <li>
           <a href="#showcase">🎬 Showcase</a>
           <ul>
-            <li><a href="#website-walkthrough">🖥️📱 Website Walkthrough</a></li>
-            <li><a href="#fluid-design-demo">💧 Fluid Design Demo</a></li>
+            <li><a href="#website-walkthrough">🖥️📱 Website Walkthrough (Desktop + Mobile)</a></li>
+            <li><a href="#fluid-design-demo">💧 Fluid Design Demo (DevTools Stretch Test)</a></li>
           </ul>
         </li>
         <li><a href="#key-features">✨ Key Features</a></li>
@@ -137,9 +137,9 @@ Below are the **Google Lighthouse** benchmark results for the desktop and mobile
 
 <div align="center">
 
-|                          🖥️ Desktop Version                          |                         📱 Mobile Version                          |
-| :------------------------------------------------------------------: | :----------------------------------------------------------------: |
-| ![Lighthouse Desktop](docs/assets/benchmark/lighthouse__desktop.png) | ![Lighthouse Mobile](docs/assets/benchmark/lighthouse__mobile.png) |
+|                                 🖥️ Desktop Version                                  |                                 📱 Mobile Version                                 |
+| :---------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: |
+| ![Lighthouse Desktop: 97/92/100/100](docs/assets/benchmark/lighthouse__desktop.png) | ![Lighthouse Mobile: 98/92/100/100](docs/assets/benchmark/lighthouse__mobile.png) |
 
 </div>
 
@@ -164,7 +164,7 @@ _For convenience, all information is divided into categories._
 <details>
 <summary>📦 Build</summary>
 
-- [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— runtime environment for JavaScript packages</sup>
+- [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— runtime environment for JavaScript</sup>
   - [![npm][npm-logo]][npm-url] <sup>— JavaScript package manager and dependency management</sup>
 - [![Gulp 5][Gulp-logo]][Gulp-url] <sup>— task runner and build pipeline orchestrator</sup>
   - **Packages integrated into Gulp:**
